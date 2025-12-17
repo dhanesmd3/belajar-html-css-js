@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Formulir</title>
+        <link rel="icon" href="icon.jpg">
+    </head>
+    <body>
+        <form>
+            <label for="nama">Nama:</label>
+            <input type="text" id="nama" placeholder="Masukkan nama" required minlength="3"><br>
+            
+            <label for="pw">Password:</label>
+            <input type="password" id="pw" required minlength="6"><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="abcd@gmail.com"><br>
+
+            <label for="Nomor Handphone">Nomor Handphone:</label>
+            <input type="tel" id="Nomor Handphone" minlength="10" maxlength="16"><br>
+
+            <label for="tl">Tanggal Lahir:</label>
+            <input type="date" id="tl"><br>
+
+            <label for="keluarga">Jumlah Anggota Keluarga:</label>
+            <input type="number" id="keluarga" min="0"><br>
+
+            <label for="gender">Jenis Kelamin:</label><br>
+
+            <input type="radio" id="l" value="l" name="gender">
+            <label for="l">Laki-laki</label>
+            <input type="radio" id="p" value="p" name="gender">
+            <label for="p">Perempuan</label>
+            <input type="radio" id="nb" value="nb" name="gender">
+            <label for="nb">Non-Binary (lu org aneh asli)</label><br>
+
+            <label for="pendidikan">Pendidikan:</label>
+            <select id="pendidikan">
+                <option value="sd">SD</option>
+                <option value="smp">SMP</option>
+                <option value="sma">SMA</option>
+                <option value="Kuliah">Kuliah</option>
+            </select><br>
+
+            <label for="cookies">Accept Cookies:</label>
+            <input type="checkbox" id="cookies" required><br>
+
+            <label for="comment">Kesan dan Pesan:</label>
+            <textarea id="comment" rows="4" cols="25"></textarea><br>
+
+            <label for="file">Foto KTP:</label>
+            <input type="file" id="file" required accept="image/jpg"><br>
+
+            <input type="reset">
+            <input type="submit">
+        </form>
+    </body>
+
+
+</html>

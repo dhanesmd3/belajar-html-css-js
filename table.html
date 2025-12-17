@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Table</title>
+        <link rel="icon" href="icon.jpg">
+    </head>
+
+    <body>
+        <table border="1" style="background-color: black;">
+            <tr align="center" style="background-color: yellow;">
+                <th width="100">Jadwal</th>
+                <th width="100">Senin</th>
+                <th width="100">Selasa</th>
+                <th width="100">Rabu</th>
+                <th width="100">Kamis</th>
+                <th width="100">Jumat</th>
+            </tr>
+
+            <tr align="center" style="background-color: palegoldenrod;">
+                <td>1.</td>
+                <td>Matematika</td>
+                <td>Fisika</td>
+                <td>Kimia</td>
+                <td>Lab Fisika</td>
+                <td>Praktikum Berkom</td>
+            </tr>
+        </table>
+            
+            <br>
+            
+            <button onclick="button1()" style="font-size: large; background-color: gray; border-radius: 25px;">Tampilkan</button>
+
+            <p id="hai">Hai</p>
+
+            <script>
+                function button1(){
+                    document.getElementById("hai").innerHTML = "Halo";
+                }
+            </script>
+    </body>
+</html>
